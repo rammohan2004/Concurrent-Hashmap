@@ -1,4 +1,4 @@
-(** Manual tests for Striped Concurrent Hash Map *)
+(** Manual tests for Striped Concurrent Hash Map    *)
 
 module IntKey = struct
   type t = int
